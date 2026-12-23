@@ -1,23 +1,23 @@
 
-<!-- ========================================= -->
-<!-- SWINI NAGAR | AI/ML DEVELOPER PORTFOLIO -->
-<!-- ========================================= -->
+<!-- ==========================================
+     SWINI NAGAR | PROFESSIONAL AI/ML PORTFOLIO
+     ========================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:3730A3,100:7C3AED&height=190&section=header&text=SWINI%20NAGAR&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20INTELLIGENT%20SYSTEMS&descAlignY=60&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:3730A3,100:7C3AED&height=200&section=header&text=SWINI%20NAGAR&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descAlignY=60&descSize=13" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B7CF6&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Professional;Exploring+Artificial+Intelligence;Learning+to+Build+Intelligent+Systems;Python+%7C+SQL+%7C+Machine+Learning;Turning+Ideas+Into+Technology" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=21&pause=1800&color=A99BFF&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Professional;Exploring+Intelligent+Systems;Python+%7C+SQL+%7C+Machine+Learning;Learning+Today%2C+Building+Tomorrow" />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/swini-nagar-9622b4458">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/nagarswini-beep">
-<img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:swininagar@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=nagarswini-beep&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=7C3AED&style=flat-square"/>
 
 </div>
 
@@ -33,28 +33,28 @@
 
 ## 👩🏻‍💻 ABOUT ME
 
-Hello! I'm **Swini Nagar**, an aspiring AI/ML professional with an interest in building intelligent, data-driven and practical technology solutions.
+Hello! I'm **Swini Nagar**, an aspiring AI/ML professional passionate about exploring Artificial Intelligence, Machine Learning and intelligent technologies.
 
-I enjoy exploring how technology works, understanding complex concepts and transforming theoretical knowledge into practical applications.
+I enjoy understanding how technology works, solving problems and transforming theoretical knowledge into practical implementations.
 
-- 🎓 Pursuing B.Sc. from Maharshi Dayanand Saraswati University.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🐍 Learning and working with Python.
-- 🗄️ Exploring SQL and Database Management Systems.
-- 🧠 Studying Deep Learning, LLMs and Agentic AI.
-- 📊 Interested in data analysis and intelligent applications.
-- 🚀 Focused on continuous learning and practical implementation.
+- 🎓 B.Sc. | Maharshi Dayanand Saraswati University
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 🐍 Exploring Python Programming
+- 🗄️ Learning SQL & Database Management
+- 🧠 Exploring Deep Learning, LLMs & Agentic AI
+- 📊 Interested in Data Analysis and intelligent applications
+- 🚀 Focused on continuous learning and building practical projects
 
-**My approach:** Learn the fundamentals, understand the logic, experiment with ideas and build meaningful solutions.
+**My philosophy:** Understand the fundamentals, experiment with ideas and create meaningful solutions.
 
 ---
 
-## 🛠️ TECHNICAL SKILLS & TECHNOLOGIES
+## ⚙️ TECHNICAL SKILLS
 
-### Programming & Databases
+### Programming & Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode&theme=dark"/>
 </p>
 
 ### Data Science & Machine Learning
@@ -67,7 +67,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 </p>
 
-### Artificial Intelligence & Deep Learning
+### Artificial Intelligence
 
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-6C63FF?style=for-the-badge"/>
@@ -78,7 +78,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge"/>
 </p>
 
-### Tools & Development
+### Development Tools
 
 <p>
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
@@ -89,28 +89,29 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 
 ---
 
-## 🧠 AREAS OF KNOWLEDGE
+## 🧠 KNOWLEDGE & LEARNING AREAS
 
 <details>
-<summary><b>01. Python Programming for AI</b></summary>
+<summary><b>01 | Python Programming for AI</b></summary>
 
 - Python Syntax and Core Concepts
 - Lists, Tuples, Sets and Dictionaries
 - Control Flow and Functions
 - Object-Oriented Programming
 - File Handling and Exception Handling
-- NumPy and Pandas
+- NumPy for Numerical Computing
+- Pandas for Data Analysis
 - Matplotlib and Seaborn
 - Introduction to Scikit-Learn
 
 </details>
 
 <details>
-<summary><b>02. Database Management Systems</b></summary>
+<summary><b>02 | Database Management Systems</b></summary>
 
 - DBMS and Data Models
 - DBMS Architecture
-- Entity Relationship Modeling
+- ER Modeling
 - Relational Models and Keys
 - SQL and CRUD Operations
 - Joins, Subqueries and Aggregations
@@ -122,7 +123,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>03. Machine Learning</b></summary>
+<summary><b>03 | Machine Learning</b></summary>
 
 - Supervised, Unsupervised and Reinforcement Learning
 - Bias-Variance Tradeoff
@@ -138,7 +139,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>04. Mathematics & Statistics for AI</b></summary>
+<summary><b>04 | Mathematics & Statistics for AI</b></summary>
 
 - Linear Algebra
 - Vectors and Matrices
@@ -152,7 +153,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>05. Deep Learning</b></summary>
+<summary><b>05 | Deep Learning</b></summary>
 
 - Artificial Neural Networks
 - Activation and Loss Functions
@@ -166,7 +167,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>06. Large Language Models (LLMs)</b></summary>
+<summary><b>06 | LLMs - From Scratch</b></summary>
 
 - Evolution of Language Models
 - Transformer Architecture
@@ -180,7 +181,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>07. Fine-Tuning LLMs</b></summary>
+<summary><b>07 | Fine-Tuning LLMs</b></summary>
 
 - Pre-training vs Fine-Tuning
 - Instruction Tuning
@@ -192,7 +193,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>08. Agentic AI</b></summary>
+<summary><b>08 | Agentic AI</b></summary>
 
 - Introduction to Agentic AI
 - Tool-Using AI Agents
@@ -204,7 +205,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>09. Big Data & MLOps</b></summary>
+<summary><b>09 | Big Data & MLOps</b></summary>
 
 - Big Data Concepts
 - Hadoop and Spark Overview
@@ -216,7 +217,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>10. Cloud Computing</b></summary>
+<summary><b>10 | Cloud Computing</b></summary>
 
 - IaaS, PaaS and SaaS
 - AWS EC2, S3 and IAM
@@ -226,29 +227,41 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 </details>
 
 <details>
-<summary><b>11. Industry Applications</b></summary>
+<summary><b>11 | Industry Applications</b></summary>
 
 - Recommendation Systems
-- Fraud Detection
+- Fraud Detection Systems
 - ChatGPT-Style AI Systems
 - Healthcare AI Applications
-- Autonomous Driving – Perception
+- Autonomous Driving - Perception
 
 </details>
 
 ---
 
-## 📂 FEATURED PROJECTS
+## 💻 PROJECTS & IMPLEMENTATIONS
+
+I believe practical implementation is an important part of learning technology.
+
+My repository will showcase projects and experiments related to:
+
+| Area | Project Focus |
+|---|---|
+| Python | Programming and problem-solving |
+| SQL | Database design and queries |
+| Data Analysis | Data manipulation and visualization |
+| Machine Learning | Algorithms and model experiments |
+| Deep Learning | Neural network implementations |
+| LLMs | Language model experiments |
+| Agentic AI | AI agents and tool integration |
 
 <div align="center">
 
-<a href="https://github.com/nagarswini-beep?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
-
-> Projects and practical implementations will be showcased here as they are developed.
 
 ---
 
@@ -256,13 +269,17 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nagarswini-beep&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nagarswini-beep&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagarswini-beep&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
@@ -272,49 +289,36 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 
 - Strengthening Python programming fundamentals.
 - Practising SQL and database concepts.
-- Exploring Machine Learning algorithms.
-- Understanding Deep Learning architectures.
+- Understanding Machine Learning algorithms.
+- Exploring Deep Learning architectures.
 - Learning how LLMs and AI agents work.
-- Building practical projects and improving problem-solving skills.
+- Building practical projects.
+- Improving problem-solving skills.
 
 ---
 
-## 🤝 LET'S CONNECT
-
-I'm always interested in learning, exchanging ideas and connecting with people who share an interest in technology and innovation.
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/swini-nagar-9622b4458">
-<img src="https://img.shields.io/badge/LinkedIn-Swini_Nagar-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Swini_Nagar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:swininagar@gmail.com">
-<img src="https://img.shields.io/badge/Email-swininagar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**"Curiosity drives learning. Consistency turns learning into creation."**
+**Always learning. Always exploring. Always building.**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:3730A3,100:7C3AED&height=110&section=footer"/>
+<sub>Designed with curiosity. Built with consistency.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:3730A3,100:7C3AED&height=120&section=footer" width="100%"/>
 
 </div>
-
-
-<!--
-**nagarswini-beep/nagarswini-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
