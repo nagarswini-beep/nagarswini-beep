@@ -16,7 +16,7 @@
 <a href="https://www.linkedin.com/in/swini-nagar-9622b4458">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/SWINI-GITHUB-USERNAME">
+<a href="https://github.com/nagarswini-beep">
 <img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:swininagar@gmail.com">
@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SWINI-GITHUB-USERNAME&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=nagarswini-beep&label=PROFILE+VIEWS&color=7C3AED&style=flat-square" />
 
 </div>
 
@@ -242,7 +242,7 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 
 <div align="center">
 
-<a href="https://github.com/SWINI-GITHUB-USERNAME?tab=repositories">
+<a href="https://github.com/nagarswini-beep?tab=repositories">
 <img src="https://img.shields.io/badge/Explore-My_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -256,13 +256,13 @@ I enjoy exploring how technology works, understanding complex concepts and trans
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SWINI-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nagarswini-beep&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SWINI-GITHUB-USERNAME&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nagarswini-beep&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SWINI-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagarswini-beep&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
